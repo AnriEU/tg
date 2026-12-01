@@ -1,1 +1,1 @@
-{"results":[{"steamUserId":"76561198384557441","steamUserName":"Negative","steamUserLevel":23,"steamUserLargeAvatarId":8,"messageTypeId":5,"messageIsAdult":1,"otherText":"Hana","gameName":"Sex_motel","gameId":"2773570"}]}
+{"results":[{"steamUserId":"76561198384557441","steamUserName":"Negative","steamUserLevel":23,"steamUserLargeAvatarId":8,"messageTypeId":6,"messageIsAdult":1,"otherText":"Hana","gameName":"Sex_motel","gameId":"2773570"}]}
