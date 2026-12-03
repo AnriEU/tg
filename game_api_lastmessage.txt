@@ -1,1 +1,1 @@
-{"results":[{"steamUserId":"76561198819534421","steamUserName":"jorkinater5000","steamUserLevel":0,"steamUserLargeAvatarId":54,"messageTypeId":1,"messageIsAdult":0,"otherText":"B3","gameName":"Sex_motel","gameId":"2773570"}]}
+{"results":[{"steamUserId":"76561198600541728","steamUserName":"xxjamesdeansmithxx","steamUserLevel":0,"steamUserLargeAvatarId":3,"messageTypeId":0,"messageIsAdult":0,"otherText":"","gameName":"Scifi_builder","gameId":"2438540"}]}
