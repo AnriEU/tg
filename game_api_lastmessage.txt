@@ -1,1 +1,1 @@
-{"results":[{"steamUserId":"76561197971070446","steamUserName":"Overside","steamUserLevel":18,"steamUserLargeAvatarId":72,"messageTypeId":4,"messageIsAdult":1,"otherText":"charlie","gameName":"Scifi_builder","gameId":"2438540"}]}
+{"results":[{"steamUserId":"76561198099167092","steamUserName":"random7","steamUserLevel":0,"steamUserLargeAvatarId":12,"messageTypeId":0,"messageIsAdult":1,"otherText":"","gameName":"Cyberpunk_sex","gameId":"2681100"}]}
