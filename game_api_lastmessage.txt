@@ -1,1 +1,1 @@
-{"results":[{"steamUserId":"76561198448505521","steamUserName":"pelevbestever","steamUserLevel":0,"steamUserLargeAvatarId":3,"messageTypeId":4,"messageIsAdult":1,"otherText":"anya","gameName":"Sex_motel","gameId":"2773570"}]}
+{"results":[{"steamUserId":"76561198448505521","steamUserName":"pelevbestever","steamUserLevel":0,"steamUserLargeAvatarId":3,"messageTypeId":5,"messageIsAdult":1,"otherText":"anya","gameName":"Sex_motel","gameId":"2773570"}]}
