@@ -1,1 +1,1 @@
-{"results":[{"steamUserId":"76561198916884639","steamUserName":"yatchikuen","steamUserLevel":5,"steamUserLargeAvatarId":3,"messageTypeId":8,"messageIsAdult":1,"otherText":"school girl 3","gameName":"Scifi_builder","gameId":"2438540"}]}
+{"results":[{"steamUserId":"76561198916884639","steamUserName":"yatchikuen","steamUserLevel":5,"steamUserLargeAvatarId":3,"messageTypeId":5,"messageIsAdult":1,"otherText":"school girl 3","gameName":"Scifi_builder","gameId":"2438540"}]}
